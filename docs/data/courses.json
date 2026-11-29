@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-28T19:32:57.185248+00:00",
-  "count": 332,
-  "course_count": 162,
+  "updated": "2026-11-29T01:54:40.869783+00:00",
+  "count": 330,
+  "course_count": 160,
   "news_count": 170,
   "items": [
     {
@@ -13,16 +13,6 @@
       "date": "2026-11-29",
       "deadline": "2026-11-29",
       "url": "https://www.sem.org.tw/Activity/A/Details/33128"
-    },
-    {
-      "id": "1f12f73aad4c",
-      "title": "新生兒高級救命術(NRP)訓練課程(不對外開放)",
-      "source": "台灣新生兒科醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-11-29",
-      "deadline": null,
-      "url": "https://tsn-neonatology.com/event_content.aspx?id=28425"
     },
     {
       "id": "dc2de2f45b01",
@@ -55,16 +45,6 @@
       "url": "https://tsn-neonatology.com/event_content.aspx?id=28408"
     },
     {
-      "id": "eb8b35146c38",
-      "title": "115年會暨學術研討會",
-      "source": "台灣新生兒科醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-06",
-      "deadline": null,
-      "url": "https://tsn-neonatology.com/event_content.aspx?id=28402"
-    },
-    {
       "id": "a7e9b7c48a09",
       "title": "新生兒高級救命術(NRP)訓練課程",
       "source": "台灣新生兒科醫學會",
@@ -73,6 +53,16 @@
       "date": "2026-12-06",
       "deadline": null,
       "url": "https://tsn-neonatology.com/event_content.aspx?id=28426"
+    },
+    {
+      "id": "eb8b35146c38",
+      "title": "115年會暨學術研討會",
+      "source": "台灣新生兒科醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-06",
+      "deadline": null,
+      "url": "https://tsn-neonatology.com/event_content.aspx?id=28402"
     },
     {
       "id": "7ea067dd1126",
@@ -2742,7 +2732,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/trueclot-inguinal-packing-trainer-ipt?_pos=1&_sid=372280c85&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/trueclot-inguinal-packing-trainer-ipt?_pos=1&_sid=75115074b&_ss=r"
     },
     {
       "id": "5224942b5b77",
@@ -2752,7 +2742,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/pages/html-sitemap-blogs?_pos=2&_sid=372280c85&_ss=r"
+      "url": "https://www.tactical-medicine.com/pages/html-sitemap-blogs?_pos=2&_sid=75115074b&_ss=r"
     },
     {
       "id": "ca8d21614ded",
@@ -2762,7 +2752,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/pages/html-sitemap?_pos=3&_sid=372280c85&_ss=r"
+      "url": "https://www.tactical-medicine.com/pages/html-sitemap?_pos=3&_sid=75115074b&_ss=r"
     },
     {
       "id": "25270ec14c56",
@@ -3313,16 +3303,6 @@
       "date": "2026-10-30",
       "deadline": "2026-10-30",
       "url": "http://www.trauma.org.tw/news/index.asp?/82.html"
-    },
-    {
-      "id": "17ea83fa3158",
-      "title": "從醫院到疾病照護網絡：TEMA 推動疾病照護風險管理與緊急應變規劃實務課程",
-      "source": "台灣緊急應變管理協會",
-      "cat": "台灣協會",
-      "type": "course",
-      "date": "2026-10-29",
-      "deadline": null,
-      "url": "https://temataiwan.blogspot.com/2026/10/tema.html"
     }
   ]
 }
