@@ -5,16 +5,8 @@
   <link>https://emsipbyluke.netlify.app</link>
   <description>自動彙整台灣及國際急救相關單位課程與最新消息</description>
   <language>zh-TW</language>
-  <lastBuildDate>Sun, 29 Nov 2026 19:55:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:28:32 +0000</lastBuildDate>
   <ttl>180</ttl>
-  <item>
-    <title>【課程】2026年冬季學術討論會暨1119台灣急診日 社團法人台灣急診醫學會、中山醫學大學附設醫院急診部</title>
-    <link>https://www.sem.org.tw/Activity/A/Details/33128</link>
-    <guid>https://www.sem.org.tw/Activity/A/Details/33128</guid>
-    <pubDate>2026-11-29</pubDate>
-    <category>台灣急診醫學會 - 台灣學會</category>
-    <description>【課程】2026年冬季學術討論會暨1119台灣急診日 社團法人台灣急診醫學會、中山醫學大學附設醫院急診部（來源：台灣急診醫學會）</description>
-  </item>
   <item>
     <title>【課程】115年住院醫師初階災難訓練課程(北區)【線上+實體】 社團法人台灣急診醫學會</title>
     <link>https://www.sem.org.tw/Activity/A/Details/33322</link>
@@ -486,6 +478,14 @@
     <pubDate>None</pubDate>
     <category>台灣急重症模擬醫學會 - 台灣學會</category>
     <description>【消息】12/26 模擬醫學在超音波導引血管穿刺術的應用工作坊取消公告（來源：台灣急重症模擬醫學會）</description>
+  </item>
+  <item>
+    <title>【消息】ACLS 2007新課程規範</title>
+    <link>http://course.tsccm.org.tw/Academic/acls01.asp</link>
+    <guid>http://course.tsccm.org.tw/Academic/acls01.asp</guid>
+    <pubDate>None</pubDate>
+    <category>中華民國重症醫學會 - 台灣學會</category>
+    <description>【消息】ACLS 2007新課程規範（來源：中華民國重症醫學會）</description>
   </item>
 </channel>
 </rss>
