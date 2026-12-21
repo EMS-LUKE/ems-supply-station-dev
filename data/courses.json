@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T21:05:52.887996+00:00",
+  "updated": "2026-12-21T00:23:51.249256+00:00",
   "count": 313,
   "course_count": 145,
   "news_count": 168,
@@ -2615,6 +2615,26 @@
       "url": "https://www.snakestaffsystems.com/product/quick-response-sling"
     },
     {
+      "id": "6d97b963ef23",
+      "title": "Mini Trauma Aid Kit (Mini-TAK)",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=daa723858&_ss=r"
+    },
+    {
+      "id": "b19e6d367f80",
+      "title": "Saline Lock Kit",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=daa723858&_ss=r"
+    },
+    {
       "id": "40b63028b17c",
       "title": "TacMed™ Field Blood Transfusion Kit",
       "source": "Tactical Medicine Training & Equipment",
@@ -2622,47 +2642,27 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=1&_sid=0b4a51c96&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=daa723858&_ss=r"
     },
     {
-      "id": "150baf1a6b28",
-      "title": "Low Titer O Whole Blood Administration Set - LTOWB-V",
+      "id": "4d680f23a2b4",
+      "title": "TacMed™ Pocket Medical",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-administration-set-ltowb-v?_pos=2&_sid=0b4a51c96&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=4&_sid=daa723858&_ss=r"
     },
     {
-      "id": "ad37ec9e265d",
-      "title": "Low Titer O Whole Blood Kit - LTOWB",
+      "id": "d2c82641e992",
+      "title": "Medic Trauma Sheet Bag",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=3&_sid=0b4a51c96&_ss=r"
-    },
-    {
-      "id": "25270ec14c56",
-      "title": "BloodBoxx™ Nesting Systems",
-      "source": "Tactical Medicine Training & Equipment",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/bloodboxx-nesting-systems?_pos=4&_sid=0b4a51c96&_ss=r"
-    },
-    {
-      "id": "e98a59a12ad9",
-      "title": "BloodBoxx™ EMS",
-      "source": "Tactical Medicine Training & Equipment",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/bloodboxx%E2%84%A2-ems?_pos=5&_sid=0b4a51c96&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=daa723858&_ss=r"
     },
     {
       "id": "715383a36e2a",
