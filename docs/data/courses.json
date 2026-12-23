@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-22T18:43:48.726059+00:00",
-  "count": 315,
-  "course_count": 144,
+  "updated": "2026-12-23T01:03:45.550304+00:00",
+  "count": 316,
+  "course_count": 145,
   "news_count": 171,
   "items": [
     {
@@ -725,8 +725,8 @@
       "url": "https://tamis.org.tw/activity/44/1287"
     },
     {
-      "id": "32dbb30467e3",
-      "title": "★★★ 學會醫事課程開課一覽表 ★★★",
+      "id": "6013f07e99f1",
+      "title": "置頂-★★★ 學會醫事課程開課一覽表 ★★★",
       "source": "臺灣醫事繼續教育學會",
       "cat": "台灣學會",
       "type": "course",
@@ -735,14 +735,24 @@
       "url": "https://www.tmed.com.tw/site_item_content_2.php?site_map_item_id=3"
     },
     {
-      "id": "9e13e8fac463",
-      "title": "★★★ 高雄中山、鳯山、路竹、台中教室長照課程開課一覽表 ★★★",
+      "id": "d7214e0797a5",
+      "title": "置頂-★★★ 高雄中山、鳯山、路竹、台中教室長照課程開課一覽表 ★★★",
       "source": "臺灣醫事繼續教育學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
       "url": "https://www.tmed.com.tw/site_item_content_2.php?site_map_item_id=106"
+    },
+    {
+      "id": "5de0abaf18c4",
+      "title": "置頂-課程錄取名單",
+      "source": "臺灣醫事繼續教育學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tmed.com.tw/site_item_content_2.php?site_map_item_id=48"
     },
     {
       "id": "db8e9410e3d6",
@@ -2645,6 +2655,16 @@
       "url": "https://www.snakestaffsystems.com/product/quick-response-sling"
     },
     {
+      "id": "ad37ec9e265d",
+      "title": "Low Titer O Whole Blood Kit - LTOWB",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=1&_sid=b8e753c6b&_ss=r"
+    },
+    {
       "id": "25270ec14c56",
       "title": "BloodBoxx™ Nesting Systems",
       "source": "Tactical Medicine Training & Equipment",
@@ -2652,7 +2672,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/bloodboxx-nesting-systems?_pos=1&_sid=0d4646fa9&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/bloodboxx-nesting-systems?_pos=2&_sid=b8e753c6b&_ss=r"
     },
     {
       "id": "e98a59a12ad9",
@@ -2662,7 +2682,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/bloodboxx%E2%84%A2-ems?_pos=2&_sid=0d4646fa9&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/bloodboxx%E2%84%A2-ems?_pos=3&_sid=b8e753c6b&_ss=r"
     },
     {
       "id": "fe95ff73d75a",
@@ -2683,16 +2703,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tactical-medicine.com/products/ready-wrap"
-    },
-    {
-      "id": "2b28b20e0e43",
-      "title": "SurSecur Nasopharyngeal Airway, – 28Fr",
-      "source": "Tactical Medicine Training & Equipment",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/sursecur-nasopharyngeal-airway-28fr"
     },
     {
       "id": "715383a36e2a",
